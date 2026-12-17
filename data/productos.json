@@ -1,0 +1,124 @@
+{
+    "productos": [
+        {
+            "id": 1,
+            "nombre": "Barra 70 % cacao",
+            "categoria": "chocolates",
+            "categoriaNombre": "Chocolates",
+            "presentacion": "80 g",
+            "descripcion": "Chocolate elaborado con cacao al 70 %.",
+            "precio": 14,
+            "imagen": "img/catalogo-barra-70.jpg"
+        },
+        {
+            "id": 2,
+            "nombre": "Barra con nibs",
+            "categoria": "chocolates",
+            "categoriaNombre": "Chocolates",
+            "presentacion": "80 g",
+            "descripcion": "Chocolate con trozos de nibs de cacao.",
+            "precio": 15,
+            "imagen": "img/catalogo-barra-nibs.jpg"
+        },
+        {
+            "id": 3,
+            "nombre": "Barra de leche 60 %",
+            "categoria": "chocolates",
+            "categoriaNombre": "Chocolates",
+            "presentacion": "80 g",
+            "descripcion": "Chocolate de leche con un contenido de cacao del 60 %.",
+            "precio": 13,
+            "imagen": "img/catalogo-barra-leche.jpg"
+        },
+        {
+            "id": 4,
+            "nombre": "Nibs de cacao",
+            "categoria": "derivados",
+            "categoriaNombre": "Cacao y derivados",
+            "presentacion": "200 g",
+            "descripcion": "Pequeños trozos de granos de cacao.",
+            "precio": 24,
+            "imagen": "img/catalogo-nibs.jpg"
+        },
+        {
+            "id": 5,
+            "nombre": "Pasta de cacao",
+            "categoria": "derivados",
+            "categoriaNombre": "Cacao y derivados",
+            "presentacion": "250 g",
+            "descripcion": "Pasta obtenida mediante la molienda de granos de cacao.",
+            "precio": 28,
+            "imagen": "img/catalogo-pasta.jpg"
+        },
+        {
+            "id": 6,
+            "nombre": "Manteca de cacao",
+            "categoria": "derivados",
+            "categoriaNombre": "Cacao y derivados",
+            "presentacion": "150 g",
+            "descripcion": "Derivado graso obtenido del procesamiento del cacao.",
+            "precio": 32,
+            "imagen": "img/catalogo-manteca.jpg"
+        },
+        {
+            "id": 7,
+            "nombre": "Cacao en polvo",
+            "categoria": "bebidas",
+            "categoriaNombre": "Bebidas",
+            "presentacion": "250 g",
+            "descripcion": "Cacao en polvo para preparar diferentes bebidas.",
+            "precio": 22,
+            "imagen": "img/catalogo-cacao-polvo.jpg"
+        },
+        {
+            "id": 8,
+            "nombre": "Chocolate de taza",
+            "categoria": "bebidas",
+            "categoriaNombre": "Bebidas",
+            "presentacion": "Barra",
+            "descripcion": "Presentación de chocolate destinada a preparar bebidas calientes.",
+            "precio": 12,
+            "imagen": "img/catalogo-chocolate-taza.jpg"
+        },
+        {
+            "id": 9,
+            "nombre": "Infusión de cáscara de cacao",
+            "categoria": "bebidas",
+            "categoriaNombre": "Bebidas",
+            "presentacion": "Presentación individual",
+            "descripcion": "Producto elaborado a partir de la cáscara del cacao.",
+            "precio": 9,
+            "imagen": "img/catalogo-infusion-cascara.jpg"
+        },
+        {
+            "id": 10,
+            "nombre": "Caja de 24 barras 70 %",
+            "categoria": "mayoristas",
+            "categoriaNombre": "Mayoristas",
+            "presentacion": "24 barras",
+            "descripcion": "Caja de barras de chocolate con 70 % de cacao.",
+            "precio": 300,
+            "imagen": "img/catalogo-caja-24-barras.jpg"
+        },
+        {
+            "id": 11,
+            "nombre": "Saco de nibs",
+            "categoria": "mayoristas",
+            "categoriaNombre": "Mayoristas",
+            "presentacion": "5 kg",
+            "descripcion": "Presentación de nibs de cacao destinada a compras por volumen.",
+            "precio": 105,
+            "imagen": "img/catalogo-saco-nibs.jpg"
+        },
+        {
+            "id": 12,
+            "nombre": "Pasta de cacao mayorista",
+            "categoria": "mayoristas",
+            "categoriaNombre": "Mayoristas",
+            "presentacion": "10 kg",
+            "descripcion": "Presentación de pasta de cacao para compradores mayoristas.",
+            "precio": 190,
+            "imagen": "img/catalogo-pasta-mayorista.jpg"
+        }
+    ]
+}

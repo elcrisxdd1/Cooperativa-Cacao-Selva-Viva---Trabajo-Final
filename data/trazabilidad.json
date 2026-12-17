@@ -1,0 +1,44 @@
+{
+    "etapas": [
+        {
+            "id": "chacra",
+            "numero": "ETAPA 01",
+            "titulo": "El cacao nace en la chacra",
+            "descripcion": "El recorrido comienza en las chacras de los productores de San Martín. Allí se cultivan los árboles de cacao y se recolectan las mazorcas cuando alcanzan su madurez. De esta manera se obtiene la materia prima que dará origen a nuestros productos.",
+            "imagen": "img/trazabilidad-chacra.jpg",
+            "alt": "Mazorcas de cacao cosechadas en una chacra de San Martín."
+        },
+        {
+            "id": "fermentacion",
+            "numero": "ETAPA 02",
+            "titulo": "Fermentación del cacao",
+            "descripcion": "Después de extraer las semillas de las mazorcas, estas pasan por un proceso de fermentación. Durante esta etapa se desarrollan características importantes que contribuyen al aroma y sabor que tendrá el cacao.",
+            "imagen": "img/trazabilidad-fermentacion.jpg",
+            "alt": "Semillas de cacao durante el proceso de fermentación."
+        },
+        {
+            "id": "secado",
+            "numero": "ETAPA 03",
+            "titulo": "Secado de los granos",
+            "descripcion": "Una vez finalizada la fermentación, los granos de cacao pasan por el secado para reducir su humedad. Este proceso permite conservarlos adecuadamente y prepararlos para las siguientes etapas de transformación.",
+            "imagen": "img/trazabilidad-secado.jpg",
+            "alt": "Granos de cacao extendidos durante el proceso de secado."
+        },
+        {
+            "id": "transformacion",
+            "numero": "ETAPA 04",
+            "titulo": "Transformación del cacao",
+            "descripcion": "Los granos secos son seleccionados y procesados para obtener diferentes derivados. Mediante operaciones como el tostado y la molienda, el cacao se convierte en materia prima para elaborar chocolates, nibs, pasta y manteca.",
+            "imagen": "img/trazabilidad-transformacion.jpg",
+            "alt": "Proceso de transformación de granos de cacao en productos derivados."
+        },
+        {
+            "id": "empaque",
+            "numero": "ETAPA 05",
+            "titulo": "Empaque y presentación",
+            "descripcion": "En la etapa final, los productos elaborados se preparan para su presentación y distribución. El empaque permite protegerlos y facilitar su identificación, almacenamiento y comercialización.",
+            "imagen": "img/trazabilidad-empaque.jpg",
+            "alt": "Productos de chocolate y cacao preparados para su empaque."
+        }
+    ]
+}
